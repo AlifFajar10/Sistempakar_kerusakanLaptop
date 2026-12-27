@@ -1,0 +1,1 @@
+# Sistempakar_kerusakanLaptop
